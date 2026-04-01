@@ -1,0 +1,9 @@
+cargo:warning=Package name: dashboard
+cargo:warning=In workspace: true
+cargo:warning=Manifest directory: C:\Users\candy\OneDrive - The Hong Kong Polytechnic University\2432\polyu-comp2432-os-group-project-azure\Project-A_Starting_Code\dashboard
+cargo:warning=Target directory: C:\Users\candy\OneDrive - The Hong Kong Polytechnic University\2432\polyu-comp2432-os-group-project-azure\Project-A_Starting_Code\target
+cargo:warning=Skipping templates (not found at C:\Users\candy\OneDrive - The Hong Kong Polytechnic University\2432\polyu-comp2432-os-group-project-azure\Project-A_Starting_Code\dashboard\templates)
+cargo:warning=Skipping programfiles (not found at C:\Users\candy\OneDrive - The Hong Kong Polytechnic University\2432\polyu-comp2432-os-group-project-azure\Project-A_Starting_Code\dashboard\programfiles)
+cargo:warning=No assets were copied. Verify that 'templates' or 'programfiles' directories exist.
+cargo:rerun-if-changed=templates
+cargo:rerun-if-changed=programfiles
